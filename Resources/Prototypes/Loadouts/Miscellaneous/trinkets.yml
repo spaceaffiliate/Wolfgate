@@ -42,6 +42,12 @@
     - PlushieSpaceLizard
 
 - type: loadout
+  id: PlushieJenn
+  storage:
+    back:
+    - PlushieJenn
+
+- type: loadout
   id: ThreeCandles
   dummyEntity: LoadoutDummyCandles
   storage:
